@@ -1,0 +1,3 @@
+import { fileURLToPath } from 'url';
+
+export const PACKAGE_ROOT = fileURLToPath(new URL('../..', import.meta.url));
